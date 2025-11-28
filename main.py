@@ -48,7 +48,7 @@ transform = transforms.Compose([
 class_name = ['cardboard','glass','metal','paper','plastic','trash']
 
 model = Test()
-model.load_state_dict(torch.load('test1.pth', map_location=device))
+model.load_state_dict(torch.load('image_model.pth', map_location=device))
 
 model.to(device)
 
@@ -56,7 +56,7 @@ st.title('image')
 st.text(' изображение')
 file = st.file_uploader('фото ', type=['jpg', 'jpeg', 'svg'])
 if not file:
-    st.info('Загрузи правилный формат')
+    st.info('Загрузи формат')
 
 if st.button('Запустить'):
 
